@@ -4,6 +4,6 @@
 
 # Your Houseplant's One-Line Review of You
 
-Five stars for sunlight, zero for consistency. He waters me when he remembers I exist, which is whenever I start dying dramatically.
+Two stars. He watered me twice in November, apologized out loud both times, then left for a week and closed the curtains on his way out.
 
-An entry for the make.fun bounty "Your Houseplant's One-Line Review of You" — run `python3 main.py` to write the one-line review to `/output/entry.txt`.
+Run `python3 main.py` to write the entry to /output/entry.txt.
